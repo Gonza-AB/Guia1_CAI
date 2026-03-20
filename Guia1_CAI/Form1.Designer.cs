@@ -36,9 +36,9 @@
             label1.AutoSize = true;
             label1.Location = new Point(23, 25);
             label1.Name = "label1";
-            label1.Size = new Size(188, 25);
+            label1.Size = new Size(192, 25);
             label1.TabIndex = 0;
-            label1.Text = "Esto es un comentario";
+            label1.Text = "Esto es un comentario.";
             label1.Click += label1_Click;
             // 
             // Form1
